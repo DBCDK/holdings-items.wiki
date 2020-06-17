@@ -65,7 +65,7 @@ In case of any discrepancy between the documentation on this page and the WSDL/X
 | `issueText` | 1.1 | yes | no | `holding` | Display text for the issue id |
 | `holdingsItem` | 1.1 | no | yes | `holding` | Information about each item in holdings |
 | `itemId` | 1.1 | yes | no | `holdingsItem` | Unique id of the item. Id of the specific copy of the bibliographic item |
-| `branchid` | 1.2 | yes | no | `holdingsItem` | Branch identifier at which the item is placed |
+| `branchId` | 1.2 | yes | no | `holdingsItem` | Branch identifier at which the item is placed |
 | `branch` | 1.1 | yes | no | `holdingsItem` | Branch at which the item is placed |
 | `department` | 1.1 | yes | no | `holdingsItem` | Department of branch (eg. books, music) |
 | `location` | 1.1 | yes | no | `holdingsItem` | Eg. DK5-classmark |
