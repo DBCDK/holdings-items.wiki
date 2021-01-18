@@ -11,8 +11,6 @@ This service will only work with version 3.5 of the Open Search Data Well, as ol
 | 1.2 | [https://holdingsitemsupdate.addi.dk/holdingsitemsupdate-1.2/HoldingsItemsUpdateServices](https://holdingsitemsupdate.addi.dk/holdingsitemsupdate-1.2/HoldingsItemsUpdateServices) | Production | [WSDL](https://holdingsitemsupdate.addi.dk/holdingsitemsupdate-1.2/HoldingsItemsUpdateServices?wsdl) |
 | 1.2 | [https://holdingsitemsupdatestaging.addi.dk/holdingsitemsupdate-1.2/HoldingsItemsUpdateServices](https://holdingsitemsupdatestaging.addi.dk/holdingsitemsupdate-1.2/HoldingsItemsUpdateServices) | Staging | [WSDL](https://holdingsitemsupdatestaging.addi.dk/holdingsitemsupdate-1.2/HoldingsItemsUpdateServices?wsdl) |
 | 1.2 | [https://holdingsitemsupdate.test.addi.dk/holdingsitemsupdate-1.2/HoldingsItemsUpdateServices](https://holdingsitemsupdate.test.addi.dk/holdingsitemsupdate-1.2/HoldingsItemsUpdateServices) | Test | [WSDL](https://holdingsitemsupdate.test.addi.dk/holdingsitemsupdate-1.2/HoldingsItemsUpdateServices?wsdl) |
-| 1.1 | [https://holdingsitemsupdate.addi.dk/holdingsitemsupdate-1.1/HoldingsItemsUpdateServices](https://holdingsitemsupdate.addi.dk/holdingsitemsupdate-1.1/HoldingsItemsUpdateServices) | Production | [WSDL](https://holdingsitemsupdate.addi.dk/holdingsitemsupdate-1.1/HoldingsItemsUpdateServices?wsdl) |
-| 1.1 | [https://holdingsitemsupdatestaging.addi.dk/holdingsitemsupdate-1.1/HoldingsItemsUpdateServices](https://holdingsitemsupdatestaging.addi.dk/holdingsitemsupdate-1.1/HoldingsItemsUpdateServices) | Staging | [WSDL](https://holdingsitemsupdatestaging.addi.dk/holdingsitemsupdate-1.1/HoldingsItemsUpdateServices?wsdl) |
 
 
 ## Release Notes
