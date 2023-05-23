@@ -8,12 +8,18 @@ This service will only work with version 3.5 of the Open Search Data Well, as ol
 
 | **Version** | **Endpoint** | **Environment** | **WSDL** |
 |-------------|--------------|-----------------|----------|
-| 1.2 | [https://holdingsitemsupdate.addi.dk/holdingsitemsupdate-1.2/HoldingsItemsUpdateServices](https://holdingsitemsupdate.addi.dk/holdingsitemsupdate-1.2/HoldingsItemsUpdateServices) | Production | [WSDL](https://holdingsitemsupdate.addi.dk/holdingsitemsupdate-1.2/HoldingsItemsUpdateServices?wsdl) |
-| 1.2 | [https://holdingsitemsupdatestaging.addi.dk/holdingsitemsupdate-1.2/HoldingsItemsUpdateServices](https://holdingsitemsupdatestaging.addi.dk/holdingsitemsupdate-1.2/HoldingsItemsUpdateServices) | Staging | [WSDL](https://holdingsitemsupdatestaging.addi.dk/holdingsitemsupdate-1.2/HoldingsItemsUpdateServices?wsdl) |
-| 1.2 | [https://holdingsitemsupdate.test.addi.dk/holdingsitemsupdate-1.2/HoldingsItemsUpdateServices](https://holdingsitemsupdate.test.addi.dk/holdingsitemsupdate-1.2/HoldingsItemsUpdateServices) | Test | [WSDL](https://holdingsitemsupdate.test.addi.dk/holdingsitemsupdate-1.2/HoldingsItemsUpdateServices?wsdl) |
+| 1.3 | [https://holdingsitemsupdate.addi.dk/holdingsitemsupdate-1.3/HoldingsItemsUpdateServices](https://holdingsitemsupdate.addi.dk/holdingsitemsupdate-1.3/HoldingsItemsUpdateServices) | Production | [WSDL](https://holdingsitemsupdate.addi.dk/holdingsitemsupdate-1.3/HoldingsItemsUpdateServices?wsdl) |
+| 1.3 | [https://holdingsitemsupdatestaging.addi.dk/holdingsitemsupdate-1.3/HoldingsItemsUpdateServices](https://holdingsitemsupdatestaging.addi.dk/holdingsitemsupdate-1.3/HoldingsItemsUpdateServices) | Staging | [WSDL](https://holdingsitemsupdatestaging.addi.dk/holdingsitemsupdate-1.3/HoldingsItemsUpdateServices?wsdl) |
+| 1.3 | [https://holdingsitemsupdate.test.addi.dk/holdingsitemsupdate-1.3/HoldingsItemsUpdateServices](https://holdingsitemsupdate.test.addi.dk/holdingsitemsupdate-1.3/HoldingsItemsUpdateServices) | Test | [WSDL](https://holdingsitemsupdate.test.addi.dk/holdingsitemsupdate-1.3/HoldingsItemsUpdateServices?wsdl) |
 
 
 ## Release Notes
+
+  * 1.3
+    * Added request parameter `lastLoanDate`
+    * Added new item status
+      * `Lost`
+      * `Discarded`
 
   * 1.2
     * Added request parameter `branchId`
@@ -70,8 +76,9 @@ In case of any discrepancy between the documentation on this page and the WSDL/X
 | `subLocation` | 1.1 | yes | no | `holdingsItem` | Eg. part of author name or title |
 | `circulationRule` | 1.1 | yes | no | `holdingsItem` | Rules about loaning possibilities |
 | `loanRestriction` | 1.2 | no | no | `holdingsItem` | Rules about loaning restrictions ('`a`'-'`g`' or blank, see: [metadata.dk](http://metadata.dk/koder-tilgaengelighed-096-delfelt-r)) |
-| `status` | 1.1 | yes | no | `holdingsItem` | Status of item. Possible values: `NotForLoan`, `OnLoan`, `OnOrder`, `OnShelf`, `Online`, `Decommissioned` |
+| `status` | 1.1 | yes | no | `holdingsItem` | Status of item. Possible values: `NotForLoan`, `OnLoan`, `OnOrder`, `OnShelf`, `Lost`, `Discarded`, `Online`, `Decommissioned` |
 | `accessionDate` | 1.1 | yes | no | `holdingsItem` | Accession date for the specific copy. |
+| `lastLoanDate` | 1.3 | yes | no | `holdingsItem` | When the item was last lend out |
 | `trackingId` | 1.1 | no | no | `holdingsItemsUpdateRequest/ onlineHoldingsItemsUpdateRequest/ completeHoldingsItemsUpdateRequest` | Unique id to track this service request |
 
 **_holdingsItemsUpdateResponse-parameters:_**
